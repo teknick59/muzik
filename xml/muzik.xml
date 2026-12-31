@@ -1,22 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <media>
 	<media>
-		<title>Psychedelic Anatolian Rock Canlı Yayın - Barış Manço, Erkin Koray, Selda Bağcan, Cem Karaca</title>
-		<thumb>https://i.ytimg.com/vi/JRQGif7Y7Kg/hqdefault.jpg</thumb>
-		<type>youtube</type>
-		<src>JRQGif7Y7Kg</src>
-	</media>
-	<media>
 		<title>Türkçe Pop Radyo Canlı Dinle - En Yeni Türkçe Pop Şarkılar 2026</title>
 		<thumb>https://i.ytimg.com/vi/BlNYYTVRBqE/hqdefault.jpg</thumb>
 		<type>youtube</type>
 		<src>BlNYYTVRBqE</src>
-	</media>
-	<media>
-		<title>En İyi Türkçe Pop Remix Şarkılar | Canlı Radyo 7/24 Kesintisiz Remix Dinle | Türkçe Remix</title>
-		<thumb>https://i.ytimg.com/vi/ez7nTy7-K-k/hqdefault.jpg</thumb>
-		<type>youtube</type>
-		<src>ez7nTy7-K-k</src>
 	</media>
 	<media>
 		<title>Pop Radyo Dinle 🔴 7/24 Canlı Yayın | En Yeni Türkçe Şarkılar</title>
@@ -25,16 +13,28 @@
 		<src>pAnOaerxoc4</src>
 	</media>
 	<media>
-		<title>Türkçe Pop Remix Canlı Radyo | Canlı Radyo Dinle 7/24 Kesintisiz Remix | Hit Şarkılar</title>
-		<thumb>https://i.ytimg.com/vi/Cug49Ayp95E/hqdefault.jpg</thumb>
+		<title>En İyi Türkçe Pop Remix Şarkılar | Canlı Radyo 7/24 Kesintisiz Remix Dinle | Türkçe Remix</title>
+		<thumb>https://i.ytimg.com/vi/ez7nTy7-K-k/hqdefault.jpg</thumb>
 		<type>youtube</type>
-		<src>Cug49Ayp95E</src>
+		<src>ez7nTy7-K-k</src>
+	</media>
+	<media>
+		<title>Psychedelic Anatolian Rock Canlı Yayın - Barış Manço, Erkin Koray, Selda Bağcan, Cem Karaca</title>
+		<thumb>https://i.ytimg.com/vi/JRQGif7Y7Kg/hqdefault.jpg</thumb>
+		<type>youtube</type>
+		<src>JRQGif7Y7Kg</src>
 	</media>
 	<media>
 		<title>Anatolian Rock Radyo Canlı Yayın - Erkin Koray, Barış Manço, Cem Karaca, Selda Bağcan</title>
 		<thumb>https://i.ytimg.com/vi/gNBep5eEy7Q/hqdefault.jpg</thumb>
 		<type>youtube</type>
 		<src>gNBep5eEy7Q</src>
+	</media>
+	<media>
+		<title>Türkçe Pop Remix Canlı Radyo | Canlı Radyo Dinle 7/24 Kesintisiz Remix | Hit Şarkılar</title>
+		<thumb>https://i.ytimg.com/vi/Cug49Ayp95E/hqdefault.jpg</thumb>
+		<type>youtube</type>
+		<src>Cug49Ayp95E</src>
 	</media>
 	<media>
 		<title>Deep House Radio • 24/7 Live Radio | Relaxing, Chill Deep House, Summer Mix 2025, Gym, Workout Music</title>
@@ -103,16 +103,16 @@
 		<src>zqi1IggVXCk</src>
 	</media>
 	<media>
-		<title>Kral Akustik Radyo - Canlı Radyo Dinle • | Online Radyo Dinle | Kralmuzik.com #canlıradyo</title>
-		<thumb>https://i.ytimg.com/vi/6He9sFxFv8Y/hqdefault.jpg</thumb>
-		<type>youtube</type>
-		<src>6He9sFxFv8Y</src>
-	</media>
-	<media>
 		<title>Kral Akustik TV | Online TV İzle | kralmuzik.com #kralpoptv</title>
 		<thumb>https://i.ytimg.com/vi/O_-NjHABJIg/hqdefault.jpg</thumb>
 		<type>youtube</type>
 		<src>O_-NjHABJIg</src>
+	</media>
+	<media>
+		<title>Kral Akustik Radyo - Canlı Radyo Dinle • | Online Radyo Dinle | Kralmuzik.com #canlıradyo</title>
+		<thumb>https://i.ytimg.com/vi/6He9sFxFv8Y/hqdefault.jpg</thumb>
+		<type>youtube</type>
+		<src>6He9sFxFv8Y</src>
 	</media>
 	<media>
 		<title>Summer Mix 2025 🍓 Best Popular Songs 2025 🍓Faded, Supergirl, A Sky Full Of Star, Perfect Cover</title>
